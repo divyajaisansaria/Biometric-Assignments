@@ -1,0 +1,21 @@
+Assignment 1 - User Authentication using Biometric Features
+=================================================================
+Users: 100 | Features/sample: 144
+Enrollment samples/user: 5 (train) | Test samples/user: 5
+
+[EUCLIDEAN]
+  Genuine scores  : mean=291.6160, std=135.4597, n=500
+  Imposter scores : mean=703.8228, std=301.7918, n=49500
+  EER             : 11.59%  (threshold = 432.0995)
+  Decidability d' : 1.762
+  ROC AUC         : 0.9496
+
+[COSINE]
+  Genuine scores  : mean=0.9895, std=0.0110, n=500
+  Imposter scores : mean=0.9604, std=0.0184, n=49500
+  EER             : 8.21%  (threshold = 0.9792)
+  Decidability d' : 1.926
+  ROC AUC         : 0.9689
+
+=================================================================
+CONCLUSION: 'COSINE' achieves the lower EER (8.21%) and is therefore the better-performing matching criterion on this dataset.
